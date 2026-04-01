@@ -1,50 +1,59 @@
-# Welcome to your Expo app 👋
+Application mobile React Native pour la gestion des enseignants
+avec calcul automatique des salaires.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+<p align="center">
+  <img src="screenshots/liste.png" width="200" />
+</p>
 
-## Get started
+## Télecharger l'APK
 
-1. Install dependencies
+<p align="center">
+  <a href="https://expo.dev/artifacts/eas/8qJznSSd9ZjWm6bSV61nnP.apk">
+    <img src="https://img.shields.io/badge/Télécharger-APK Android-blue?style=for-the-badge&logo=android" />
+  </a>
+</p>
 
-   ```bash
-   npm install
-   ```
+## Fonctionnalités
 
-2. Start the app
+- ✅ Ajouter un enseignant
+- ✅ Afficher la liste avec salaire automatique
+- ✅ Modifier un enregistrement
+- ✅ Supprimer un enregistrement
+- ✅ Statistiques : salaire min, max, total
+- ✅ Histogramme des salaires
 
-   ```bash
-   npx expo start
-   ```
+## Technologies utilisées
 
-In the output, you'll find options to open the app in a
+React Native + Expo (Framework mobile)
+NativeWind (TailwindCSS)
+Supabase (Base de données)
+Typescript (Typage)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Installation local
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+# Cloner projet
 
-## Get a fresh project
+git clone https://github.com/Landry726/Gestion-des-enseignants.git
 
-When you're ready, run:
+cd gestion-enseignants
 
-```bash
-npm run reset-project
-```
+# Installer les dépendances
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+npm install
 
-## Learn more
+# Créer le fichier .env
 
-To learn more about developing your project with Expo, look at the following resources:
+cp .env.example .env
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Créez un fichier `.env` :
 
-## Join the community
+EXPO_PUBLIC_SUPABASE_URL=https://VOTRE_URL.supabase.co
+EXPO_PUBLIC_SUPABASE_ANON_KEY=VOTRE_CLE_ANON
 
-Join our community of developers creating universal apps.
+# Lancer
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+npx expo start
+
+# Auteur
+
+**_ Landry _**
